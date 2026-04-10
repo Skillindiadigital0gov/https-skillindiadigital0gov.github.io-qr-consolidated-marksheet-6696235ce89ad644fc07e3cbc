@@ -1,1 +1,1 @@
-# https-skillindiadigital0gov.github.io-qr-consolidated-marksheet-6696235ce89ad644fc07e3cbc
+# qr-consolidated-marksheet-6696235ce89ad644fc07e3cbc
